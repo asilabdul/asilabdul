@@ -1,6 +1,8 @@
 ### Hey, I'm Asil 👋
 
-I'm a Software Engineering student at **Western University** (graduating May 2028) looking for **Summer 2027 SWE internships**.
+I'm a Software Engineering student at **Western University** (graduating May 2028).
+
+
 
 Right now I'm an Information Science Research Analyst intern at Western's **HEALab**, where I built a Python ETL pipeline and interactive JavaScript dashboard tracking Ontario retail store data. Before that, I was a Software Developer Intern at **Lawson Health Research Institute**, building Node.js/Express REST APIs and MongoDB backends for **My Brain Pacer**, a React Native clinical-trial app (private repo).
 
